@@ -6,7 +6,7 @@
 ## Creating the Function
 - All commands created using the default configuration require the following function format:
 ```javascript
-function <command_name>(sender, commandName, args, event)
+function <command_name>(sender, commandName, args, nhplugin, event)
 ```
 - The sender is the instance of the CommmandSender
 - The commandName is the name of the command that was invoked
@@ -17,7 +17,7 @@ function <command_name>(sender, commandName, args, event)
 - To write the command many of the default objects from both the Bukkit and Spigot APIs are loaded by default (For a full list see here)
 - Below is an example of the fly command to put in the fly.js file
 ```javascript
-function fly(sender, commandName, args, event){
+function fly(sender, commandName, args, nhplugin, event){
      if(sender.hasPermission("nh.fly")){
           sender..setAllowFlight(true); // The player is now flying
      }else{
