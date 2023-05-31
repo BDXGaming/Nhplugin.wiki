@@ -41,3 +41,5 @@ var commandFunctions = {"fly":fly}
 commandNames:
   - fly
 ```
+
+Congrats! You have created your first command using Nhplugin! However, this is only a sample of what can be done. Full command argument tab completion and many other customizations can still be done!
