@@ -17,7 +17,7 @@ function <event_handler_name>(event, nhplugin){}
 function playerJoinEvent(event, nhplugin){
 
     var player = event.getPlayer()
-    Bukkit.broadcast(player.getDisplayName() + " has joined the server"!, "nh.join_alerts")
+    Bukkit.broadcast(player.getDisplayName() + " has joined the server", "nh.join_alerts")
 }
 ```
 - This will broadcast to all players with the nh.chat permission when a user joins the server
