@@ -1,7 +1,7 @@
 # Welcome to the Nhplugin wiki!
 
 ## What Does the Wiki Cover?
-- The Wiki outlines how to use the plugin for creating custom Javascript commands and event listeners
+- The Wiki outlines how to use the plugin for  and event listeners
 
 ## Basics on how the Plugin Works
 - The plugin works by loading Javascript code into Java and using the Nashorn Script engine to parse the JS into code that can be run within Java.
