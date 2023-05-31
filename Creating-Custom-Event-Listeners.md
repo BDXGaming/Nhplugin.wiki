@@ -22,3 +22,6 @@ function playerJoinEvent(event, nhplugin){
 }
 ```
 - This will broadcast to all players with the nh.chat permission when a user joins the server
+
+## Registering the Event Listener
+- To register the event listener, the eventHandler.js script in the /plugins/Nhplugin/scripts/eventHandler.js must be modified.
