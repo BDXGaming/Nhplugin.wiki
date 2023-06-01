@@ -14,7 +14,7 @@ function <command_name>(sender, commandName, args, nhplugin, event)
 - The event is the event that was called when the command was invoked (Provided for more granular control over command implementations) 
 
 ## Writing the Command
-- To write the command many of the default objects from both the Bukkit and Spigot APIs are loaded by default (For a full list see here)
+- To write the command many of the default objects from both the Bukkit and Spigot APIs are loaded by default (For a full list see [here](https://github.com/BDXGaming/Nhplugin/wiki/Built-in-Javascript-Objects-(Accessible-Java-Classes)))
 - Below is an example of the fly command to put in the fly.js file
 ```javascript
 function fly(sender, commandName, args, nhplugin, event){
