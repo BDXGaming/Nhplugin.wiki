@@ -19,7 +19,7 @@ function <command_name>(sender, commandName, args, nhplugin, event)
 ```javascript
 function fly(sender, commandName, args, nhplugin, event){
      if(sender.hasPermission("nh.fly")){
-          sender..setAllowFlight(true); // The player is now flying
+          sender.setAllowFlight(true); // The player is now flying
      }else{
           sender.sendMessage(permissionErrorMessage); // Sends the default lacking permissions to execute message
      }
